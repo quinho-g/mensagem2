@@ -53,6 +53,9 @@ p {
 } a {
     transition: 0.3s;
     text-decoration: none;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
 }
 a:hover {
     transform: scale(1.05);
@@ -548,6 +551,7 @@ section {
 }
 
 }
+
 
 
 
